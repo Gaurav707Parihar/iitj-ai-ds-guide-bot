@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IIT Jodhpur AI DS Guide Bot</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      text-align: center;
+      color: white;
+      padding: 2rem;
+    }
+
+    .logo {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 400;
+      opacity: 0.85;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      opacity: 0.7;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 16px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+    .topics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+
+    .topic-tag {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 0.85rem;
+      color: white;
+    }
+
+    .made-by {
+      font-size: 0.85rem;
+      opacity: 0.6;
+      margin-top: 1rem;
+    }
+
+    footer {
+      color: white;
+      opacity: 0.5;
+      font-size: 0.8rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="logo">🎓</div>
+    <h1>IIT J AI DS Guide Bot</h1>
+    <h2>BS/BSc AI & Data Science — IIT Jodhpur</h2>
+    <p class="subtitle">Ask me anything about the program!</p>
+
+    <div class="card">
+      <p>👋 Hi! I can answer your questions about<br>
+      IIT Jodhpur's BS/BSc AI & Data Science program.<br>
+      Click the chat icon below to get started!</p>
+    </div>
+
+    <div class="topics">
+      <span class="topic-tag">📚 About Program</span>
+      <span class="topic-tag">💰 Fees & Admission</span>
+      <span class="topic-tag">📖 Subjects</span>
+      <span class="topic-tag">🚀 Career Scope</span>
+      <span class="topic-tag">🏛 Campus Info</span>
+    </div>
+
+    <p class="made-by">Made by Gaurav Parihar | IIT Jodhpur</p>
+  </div>
+
+  <footer>BS/BSc AI & Data Science Assignment — 2026</footer>
+
+  <!-- WotNot Chatbot Script — apna script yahan paste karo -->
+  <script src="https://app.wotnot.io/chat-widget/38C8t7mHy6gT070710641177krAAXTsR.js" defer></script>
+
+</body>
+</html>
+```
